@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="240" viewBox="0 0 480 240">
+  <rect width="480" height="240" rx="16" fill="#0f172a"/>
+  <rect x="24" y="24" width="432" height="192" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="120" cy="120" r="46" fill="#0284c7" opacity="0.25"/>
+  <circle cx="120" cy="120" r="24" fill="#38bdf8"/>
+  <text x="195" y="102" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#f8fafc">AuthentiX</text>
+  <text x="195" y="130" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#94a3b8">Smart Electronic Health Analyzer</text>
+  <text x="195" y="156" font-family="Consolas, monospace" font-size="13" fill="#38bdf8">Raspberry Pi • AI • Python</text>
+</svg>

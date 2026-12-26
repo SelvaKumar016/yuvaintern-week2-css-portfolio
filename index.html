@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Responsive Styled Portfolio of Selva Kumar R — B.Tech AI & Data Science Student" />
+  <title>Selva Kumar R | Responsive CSS Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>Selva Kumar R</h1>
+        <p class="tagline">B.Tech AI &amp; Data Science Student | Aspiring Web &amp; AI Developer</p>
+      </div>
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact" class="nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section id="about" class="card-section">
+      <h2>About Me</h2>
+      <div class="about-layout">
+        <img
+          src="images/profile-avatar.svg"
+          alt="Profile illustration for Selva Kumar R"
+          width="170"
+          height="170"
+          class="profile-img"
+        />
+        <div class="about-copy">
+          <p>
+            Hello! I am <strong>Selva Kumar R</strong>, a 3rd-year B.Tech Artificial Intelligence
+            and Data Science student at Hindustan Institute of Technology and Science (HITS),
+            Chennai, Tamil Nadu.
+          </p>
+          <p>
+            I build responsive, accessible web interfaces with clean HTML and modern CSS
+            alongside Python, Machine Learning, and full-stack development projects.
+          </p>
+          <div class="about-actions">
+            <a href="#projects" class="btn btn-primary">View My Projects</a>
+            <a href="https://github.com/SelvaKumar016" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              GitHub Profile
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="card-section">
+      <h2>Technical Skills</h2>
+      <ul class="skills-list">
+        <li>HTML5 &amp; Semantic Markup</li>
+        <li>CSS3, Flexbox &amp; CSS Grid</li>
+        <li>JavaScript (ES6+)</li>
+        <li>Python &amp; Machine Learning</li>
+        <li>C, C++ &amp; Java</li>
+        <li>MySQL Database Management</li>
+        <li>Git, GitHub &amp; VS Code</li>
+        <li>Raspberry Pi &amp; Flutter</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="card-section">
+      <h2>Featured Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <img
+            src="images/project-authentix.svg"
+            alt="AuthentiX smart electronic device health analyzer banner"
+          />
+          <div class="project-body">
+            <h3>AuthentiX</h3>
+            <p>
+              A smart electronic device health analyzer built to evaluate second-hand
+              electronics and generate a trust score with a diagnostic report.
+            </p>
+            <span class="tech-tag">Raspberry Pi • AI • Python</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img
+            src="images/project-quiz.svg"
+            alt="Cloud-Based Online Quiz Application banner"
+          />
+          <div class="project-body">
+            <h3>Cloud-Based Online Quiz App</h3>
+            <p>
+              An online quiz platform featuring multiple sections, interactive questions,
+              and a cloud-ready Flask and MySQL architecture.
+            </p>
+            <span class="tech-tag">HTML • CSS • JS • Flask • MySQL</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img
+            src="images/project-parking.svg"
+            alt="SmartGrow Parking mobile application banner"
+          />
+          <div class="project-body">
+            <h3>SmartGrow Parking</h3>
+            <p>
+              A smart parking application concept allowing parking owners to list available
+              slots and users to find and book parking spaces easily.
+            </p>
+            <span class="tech-tag">Flutter • Dart • Firebase</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="card-section">
+      <h2>Contact Me</h2>
+      <form class="contact-form" action="#" method="post">
+        <div class="form-row">
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Enter your name" required />
+          </div>
+
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="Enter your email" required />
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="message">Message</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            placeholder="Write your message here..."
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Selva Kumar R</p>
+      <div class="footer-links">
+        <a href="https://github.com/SelvaKumar016" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/selvakumar016" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:16selvakumar@gmail.com">16selvakumar@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
